@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <meta charset="PT-BR">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrelas Do Amanha</title>
+
+    <link rel="stylesheet" href="styles/index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <main>
+            <div class="main-container">
+                <div class="bakc">
+                    <img src="assets/icons/icons/arrow-left-02.svg" alt="icone de voltar">
+                    <span>Voltar</span>
+                </div>
+
+                <h1>Formulario De Matricula</h1>
+                <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.
+                </p>
+
+                <form method="post" enctype="multipart/form-data">
+                    <fieldset class="child-info">
+                        <legend>Informações da criança</legend>
+
+                        <div class="imput-wrapper">
+                            <label for="fullname">Nome Completo</label>
+                            <input id="fullname" type="text" placeholder="qual o nome da crianca">
+                        </div>
+
+                        <div class="imput-wrapper">
+                            <label for="">Data de nascimento</label>
+                            <input type="date" id="birth" name="birth" lang="PT-BR">
+                        </div>
+
+                        <div class="select-wrapper">
+                            <label for="gender">Sexo</label>
+                            <select name="gender" id="gender">
+                                <option value="famale">Feminino</option>
+                                <option value="male">Masculino</option>
+                                <option value="na">Prefiro não responder</option>
+                            </select>
+                        </div>
+
+                        <div class="textarea-wrapper">
+                            <label for="medical-info">Informações Medicas</label>
+                            <textarea name="medical-info" id="medical-info"
+                            cols="30"rows="10"
+                            placeholder="A criança possui alguma condição médica que a escola deva estar ciente? (Se sim, especifique.)"
+                            ></textarea>
+                        </div>
+
+                        <div class="droparea-wrapper">
+                            <input type="file" name="birth-file" id="birth-file">
+                            <img src="assets/icons/icons/cloud-upload.svg" alt="">
+                            <p>
+                                Clique aqui para <br>
+                                selecionar os arquivos
+                            </p>
+                        </div>
+
+                    </fieldset>
+                </form>
+        </main>
+
+        <aside>
+            <div class="aside-container">
+                <header>
+                    <img src="assets/icons/icons/logo.svg" alt="logo estrelas do amanha">
+                    <h2>Porque cada momento
+                        <span>
+                            aprendizado
+                        </span>
+                        conta
+                    </h2>
+                    <p>
+                        Inscreva seu filho em nossa escola e veja-o florescer em um ambiente acolhedor, seguro e
+                        estimulante.
+                    </p>
+                </header>
+
+                <img src="assets/icons/icons/pana.svg"
+                    alt="ilustracao de uma professora com criancas prestando atencao">
+            </div>
+        </aside>
+    </div>
+</body>
+
+</html>
+
+<div style="display: inline-block;"> <br>
+    <img align="center" src="" alt="">
+</div>
